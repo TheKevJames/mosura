@@ -4,7 +4,7 @@
 FROM ghcr.io/astral-sh/uv:0.13.12 AS uv
 
 
-FROM python:3.15.2-slim-bookworm AS base
+FROM python:3.15.3-slim-bookworm AS base
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
