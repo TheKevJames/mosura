@@ -810,7 +810,7 @@ dev = [
     { name = "flake8-complicated-walrus", specifier = "==2.1.0" },
     { name = "flake8-import-restrictions", specifier = "==2.1" },
     { name = "flake8-requirements", specifier = "==2.3.0" },
-    { name = "niquests", specifier = "==3.21.3" },
+    { name = "niquests", specifier = "==3.21.6" },
     { name = "pylint", specifier = "==4.1.5" },
     { name = "pytest", specifier = "==9.2.0" },
     { name = "pytest-asyncio", specifier = "==1.5.0" },
@@ -827,16 +827,16 @@ wheels = [
 
 [[package]]
 name = "niquests"
-version = "3.21.3"
+version = "3.21.6"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "charset-normalizer" },
     { name = "urllib3-future" },
     { name = "wassima", marker = "sys_platform != 'emscripten'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0b/e1/e73e2cdb3374e7b442d708de6f87555f00faa4fdb3e347d5ae6df66d472a/niquests-3.21.3.tar.gz", hash = "sha256:6fd476cd2612da6690df6162bb4f314970695bc32ccb68033208d390bb1ac679", size = 1103048, upload-time = "2026-11-09T07:05:00.389Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ee/d9/89ee279207d8d10329fbbadaba9d3fb1dff560c57821dc631a1ad5a86573/niquests-3.21.6.tar.gz", hash = "sha256:d7bc395f1c6e64d750fa806b073e0a5dcceddcf4075e8277e8d31b0d48eb7dd6", size = 1160205, upload-time = "2026-12-21T13:06:02.726Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/54/72/4a0ba16f82c2d66854480079f5d6eee25be14025e171a2c25566d0c82db2/niquests-3.21.3-py3-none-any.whl", hash = "sha256:fce4988339389965418ab4ef94f7f246dba648cbeffa90cca33f801b882d3d7a", size = 229403, upload-time = "2026-11-09T07:04:58.352Z" },
+    { url = "https://files.pythonhosted.org/packages/e4/f6/bfb5e0483b051c40cd2143dd562f98c3010e763f16341a612df041bf0891/niquests-3.21.6-py3-none-any.whl", hash = "sha256:c3c42cd07612371db39c45972e012aaa51587fe69671e47811dda48781e28b3c", size = 233951, upload-time = "2026-12-21T13:06:01.02Z" },
 ]
 
 [[package]]
